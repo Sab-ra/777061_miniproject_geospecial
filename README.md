@@ -47,22 +47,28 @@ Outputs go to:
 python -m sabra_geoetl.prefect_flow
 ```
 
+### 4) Run via Docker (reproducible)
+```bash
+docker build -t sabra-geoetl:local .
+docker run --rm -v "$PWD/outputs:/app/outputs" sabra-geoetl:local
+```
+
 ## Mini-project plan (phases)
 
 ### Phase A — Baseline (1–2 hours)
 - [x] Repo scaffold + README + config.
-- [ ] STAC search + choose item.
-- [ ] NDVI compute + write GeoTIFF.
+- [x] STAC search + choose item.
+- [x] NDVI compute + write GeoTIFF.
 
 ### Phase B — “Engineering Support” (2–4 hours)
-- [ ] Validation gates (nodata %, NDVI range, pixel count).
-- [ ] Feature store Parquet table (append per run).
-- [ ] CLI arguments + structured logs.
+- [x] Validation gates (nodata %, NDVI range, pixel count).
+- [x] Feature store Parquet table (append per run).
+- [x] CLI arguments + structured logs.
 
 ### Phase C — “Production-like” (half day)
 - [ ] Prefect orchestration (retries, caching, parameters).
-- [ ] Dockerfile.
-- [ ] GitHub Actions CI (lint + quick smoke test).
+- [x] Dockerfile.
+- [x] GitHub Actions CI (lint + quick smoke test).
 
 ### Phase D — Stretch goals (optional)
 - [ ] Write output as a COG (cloud optimized).
