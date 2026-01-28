@@ -1,0 +1,2 @@
+[console_scripts]
+metricsat-geoetl = metricsat_geoetl.cli:main

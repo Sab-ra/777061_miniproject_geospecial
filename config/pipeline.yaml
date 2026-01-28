@@ -1,0 +1,22 @@
+stac:
+  api_url: "https://earth-search.aws.element84.com/v1"
+  collection: "sentinel-2-l2a"
+  max_cloud_cover: 20
+
+aoi:
+  # Luxembourg-ish demo bbox (EPSG:4326)
+  # min_lon, min_lat, max_lon, max_lat
+  bbox: [6.00, 49.55, 6.20, 49.70]
+
+time:
+  # ISO8601 interval
+  datetime: "2025-06-01/2025-06-30"
+
+output:
+  dir: "outputs"
+  ndvi_tif: "ndvi.tif"
+  features_parquet: "features.parquet"
+
+validation:
+  max_nodata_fraction: 0.50
+  min_pixels: 2000
