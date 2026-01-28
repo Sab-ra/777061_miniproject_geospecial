@@ -18,4 +18,4 @@ COPY config /app/config
 
 ENV PYTHONPATH=/app/src
 
-CMD ["python", "-m", "metricsat_geoetl.cli", "run", "--config", "config/pipeline.yaml"]
+CMD ["python", "-m", "sabra_geoetl.cli", "run", "--config", "config/pipeline.yaml"]

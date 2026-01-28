@@ -35,7 +35,7 @@ pip install -e .
 
 ### 2) Run the pipeline
 ```bash
-python -m metricsat_geoetl.cli run --config config/pipeline.yaml
+python -m sabra_geoetl.cli run --config config/pipeline.yaml
 ```
 
 Outputs go to:
@@ -44,7 +44,7 @@ Outputs go to:
 
 ### 3) (Optional) Run via Prefect
 ```bash
-python -m metricsat_geoetl.prefect_flow
+python -m sabra_geoetl.prefect_flow
 ```
 
 ## Mini-project plan (phases)
@@ -72,7 +72,7 @@ python -m metricsat_geoetl.prefect_flow
 ## How this maps to the job description
 - **Productionize model outputs** → `run_pipeline()` makes NDVI generation repeatable.
 - **ETL/ELT + validation** → STAC ingest + checks + stored artifacts.
-- **Convert research code** → package in `src/metricsat_geoetl` + CLI.
+- **Convert research code** → package in `src/sabra_geoetl` + CLI.
 - **Maintain geospatial stacks** → rasterio + windowed reads from COGs.
 - **Orchestration** → Prefect flow.
 
