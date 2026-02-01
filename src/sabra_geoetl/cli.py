@@ -9,7 +9,7 @@ from .pipeline import run_pipeline
 
 def main() -> None:
     parser = argparse.ArgumentParser(
-        prog="metricsat-geoetl",
+        prog="sabra-geoetl",
         description="Public STAC → NDVI ETL demo pipeline",
     )
     parser.add_argument(

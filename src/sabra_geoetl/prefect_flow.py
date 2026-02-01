@@ -15,7 +15,7 @@ def run_once(config_path: Path) -> None:
     run_pipeline(config=config, project_root=project_root)
 
 
-@flow(name="metricsat-geoetl-demo")
+@flow(name="sabra-geoetl-demo")
 def main() -> None:
     project_root = Path(__file__).resolve().parents[2]
     config_path = project_root / "config" / "pipeline.yaml"
